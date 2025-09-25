@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Loja de Jogos</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand" href="#">GameStore</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Alternar navegação">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-center">
+          <li class="nav-item"><a class="nav-link active" href="#">Início</a></li>
+          <li class="nav-item"><a class="nav-link" href="#produtos">Jogos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+          <li class="nav-item">
+            <button id="cartBtn" class="btn btn-outline-light ms-3 position-relative">
+              Carrinho
+              <span id="cartCount" class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+                0
+              </span>
+            </button>
+          </li>
+          <li class="nav-item ms-3">
+            <a href="login.html" class="btn btn-outline-light">Login</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="bg-primary text-white text-center py-5 mb-4">
+    <div class="container">
+      <h1 class="fw-light">Bem-vindo à GameStore</h1>
+      <p class="lead">Os melhores jogos para você se divertir!</p>
+    </div>
+  </header>
+
+  <section id="produtos" class="container mb-5">
+    <h2 class="mb-4 text-center">Nossos Jogos</h2>
+    <div class="row g-4">
+
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card h-100">
+          <img src="img/mario.png" class="card-img-top" alt="Super Mario Party" />
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Super Mario Party</h5>
+            <p class="card-text flex-grow-1">Explore mundos fantásticos e viva uma aventura inesquecível.</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="text-primary fs-5 fw-bold">R$299,99</span>
+              <button class="btn btn-success btn-sm buy-btn" data-name="Super Mario Party" data-price="299.99">Comprar</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card h-100">
+          <img src="img/fifa.png" alt="">
+          <class="card-img-top" alt="Jogo de Futebol" />
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">FC 25</h5>
+            <p class="card-text flex-grow-1">Prepare-se para a experiência realista de Futebol</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="text-primary fs-5 fw-bold">R$ 263,00</span>
+              <button class="btn btn-success btn-sm buy-btn" data-name="FC 25" data-price="263,00">Comprar</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card h-100">
+          <img src="img/tomb.png" alt=""
+            class="card-img-top" alt="Jogo Estratégia" />
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Shadow of the Tomb Raider</h5>
+            <p class="card-text flex-grow-1">Jogo de ação e aventura cinematográfico</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="text-primary fs-5 fw-bold">R$ 62,37</span>
+              <button class="btn btn-success btn-sm buy-btn" data-name="Shadow of the Tomb Raider" data-price="62,37">Comprar</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card h-100">
+          <img src="img/good.png"
+            class="card-img-top" alt="Jogo RPG" />
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Good of War</h5>
+            <p class="card-text flex-grow-1">Kratos, um guerreiro esparto que busca vingar-se dos seus antigos mestres, enfrentando Deuses e criaturas.</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="text-primary fs-5 fw-bold">R$ 41,99</span>
+              <button class="btn btn-success btn-sm buy-btn" data-name="Good of War" data-price="41,99">Comprar</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card h-100">
+          <img src="img/five1.png" alt="">
+          <class="card-img-top" alt="Jogo de terror" />
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Five Night at Freddy's</h5>
+            <p class="card-text flex-grow-1">Você é um guarda noturno na pizzaria Freddy Fazbear's Pizza. O objetivo é sobreviver por cinco noites, das 00:00 às 06:00, evitando os animatrônicos assassinos.</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="text-primary fs-5 fw-bold">R$ 10,89</span>
+              <button class="btn btn-success btn-sm buy-btn" data-name="Five Night at Freddy's" data-price="10,89">Comprar</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card h-100">
+          <img src="img/fiv2.png" alt="">
+          <class="card-img-top" alt="Jogo de terror" />
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Five Night at Freddy's 2</h5>
+            <p class="card-text flex-grow-1">Você é Jeremy Fitzgerald, um novo guarda noturno, O jogo introduz novos animatrônicos e mecânicas. Agora, além dos antigos, você enfrenta versões "Toy" dos personagens e a Marionete (Puppet). Sem portas para se proteger.</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="text-primary fs-5 fw-bold">R$ 16,59</span>
+              <button class="btn btn-success btn-sm buy-btn" data-name="Five Night at Freddy's 2" data-price="16,59">Comprar</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card h-100">
+          <img src="img/fiv3.png" alt="">
+          <class="card-img-top" alt="Jogo de terror" />
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Five Night at Freddy's 3</h5>
+            <p class="card-text flex-grow-1"> A história se passa 30 anos após o fechamento da Freddy Fazbear's Pizza. Você é um guarda noturno em uma atração de terror chamada Fazbear's Fright, baseada nos mistérios não resolvidos da pizzaria.</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="text-primary fs-5 fw-bold">R$ 16,59</span>
+              <button class="btn btn-success btn-sm buy-btn" data-name="Five Night at Freddy's 3" data-price="16,59">Comprar</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card h-100">
+          <img src="img/fiv4.png" alt="">
+          <class="card-img-top" alt="Jogo de terror" />
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Five Night at Freddy's 4</h5>
+            <p class="card-text flex-grow-1"> Você joga como uma criança em sua própria casa, atormentada por versões pesadelo dos animatrônicos. O jogo se passa entre 00:00 e 06:00, e você deve se defender dos Nightmare animatronics.</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="text-primary fs-5 fw-bold">R$ 16,59</span>
+              <button class="btn btn-success btn-sm buy-btn" data-name="Five Night at Freddy's 4" data-price="16,59">Comprar</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card h-100">
+          <img src="img/security.png" alt="">
+          <class="card-img-top" alt="Jogo de terror" />
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Five nights at freddy's security breach</h5>
+            <p class="card-text flex-grow-1">  Você joga como Gregory, um garoto preso no Mega Pizzaplex de Freddy Fazbear durante a noite. Gregory precisa sobreviver até as 6 da manhã enquanto foge dos animatrônicos Glamrock.</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="text-primary fs-5 fw-bold">R$ 39,99</span>
+              <button class="btn btn-success btn-sm buy-btn" data-name="Five nights at freddy's security breach" data-price="39,99">Comprar</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card h-100">
+          <img src="img/fc24.png" alt="">
+          <class="card-img-top" alt="Jogo de Futebol" />
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Fc 2024</h5>
+            <p class="card-text flex-grow-1"> O EA Sports FC 24 é um jogo de futebol que oferece uma experiência imersiva com gráficos aprimorados e jogabilidade realista. Inclui diversos modos de jogo.</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="text-primary fs-5 fw-bold">R$ 227,00</span>
+              <button class="btn btn-success btn-sm buy-btn" data-name="Fc 2024" data-price="227,00">Comprar</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card h-100">
+          <img src="img/last.png" alt="">
+          <class="card-img-top" alt="Jogo de ação e aventura" />
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">The last of us</h5>
+            <p class="card-text flex-grow-1"> A história se passa em um mundo pós-apocalíptico, onde uma infecção fúngica transformou grande parte da população em criaturas agressivas.</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="text-primary fs-5 fw-bold">R$ 139,79</span>
+              <button class="btn btn-success btn-sm buy-btn" data-name="The last of us" data-price="139,79">Comprar</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card h-100">
+          <img src="img/gta5.png" alt="">
+          <class="card-img-top" alt="Jogo de ação e aventura" />
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">GTA V</h5>
+            <p class="card-text flex-grow-1"> Ambientado na fictícia cidade de Los Santos, que é uma recriação de Los Angeles, o jogo oferece um mundo aberto vasto e detalhado, permitindo aos jogadores explorar uma variedade de ambientes urbanos e rurais.</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="text-primary fs-5 fw-bold">R$ 159,99</span>
+              <button class="btn btn-success btn-sm buy-btn" data-name="GTA V" data-price="159,99">Comprar</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="contato" class="bg-light py-5">
+    <div class="container">
+      <h2 class="mb-4 text-center">Fale Conosco</h2>
+      <form class="mx-auto" style="max-width: 600px;">
+        <div class="mb-3">
+          <label for="nome" class="form-label">Nome</label>
+          <input type="text" class="form-control" id="nome" placeholder="Seu nome" required />
+        </div>
+        <div class="mb-3">
+          <label for="email" class="form-label">E-mail</label>
+          <input type="email" class="form-control" id="email" placeholder="seu@email.com" required />
+        </div>
+        <div class="mb-3">
+          <label for="mensagem" class="form-label">Mensagem</label>
+          <textarea class="form-control" id="mensagem" rows="4" placeholder="Escreva sua mensagem" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary w-100">Enviar</button>
+      </form>
+    </div>
+  </section>
+
+
+  <div class="modal fade" id="cartModal" tabindex="-1" aria-labelledby="cartModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="cartModalLabel">Carrinho de Compras</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <ul id="cartItems" class="list-group"></ul>
+          <div>Total: R$ <span id="cartTotal">0.00</span></div>
+        </div>
+        <div class="modal-footer">
+          <button id="clearCartBtn" class="btn btn-danger">Limpar Carrinho</button>
+          <button id="checkoutBtn" class="btn btn-success">Finalizar Compra</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script src="script.js"></script>
+</body>
+</html>

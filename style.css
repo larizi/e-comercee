@@ -1,0 +1,36 @@
+
+  body {
+    background-color: #f8f9fa;
+  }
+
+  .card {
+    transition: transform 0.2s;
+  }
+
+  .card:hover {
+    transform: scale(1.05);
+  }
+
+  .navbar-brand {
+    font-weight: bold;
+  }
+
+  .btn-success {
+    background-color: #230d9e;
+    border: none;
+  }
+
+  .btn-success:hover {
+    background-color: #218838;
+  }
+
+  .text-primary {
+    color: #000000 !important;
+  }
+
+ #loginModal .modal-dialog {
+      max-width: 400px;
+    }
+    #cartModal .modal-dialog {
+      max-width: 600px;
+    }

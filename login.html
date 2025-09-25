@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Login - GameStore</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+</head>
+<body class="bg-light">
+
+  <div class="container d-flex justify-content-center align-items-center vh-100">
+    <div class="card shadow-sm p-4" style="max-width: 400px; width: 100%;">
+      <h3 class="mb-4 text-center">Cadastro / Login</h3>
+      <form id="loginForm" novalidate>
+        <div class="mb-3">
+          <label for="email" class="form-label">E-mail</label>
+          <input type="email" class="form-control" id="email" placeholder="seu@email.com" required>
+          <div class="invalid-feedback">Por favor, insira um e-mail válido.</div>
+        </div>
+        <div class="mb-3">
+          <label for="nome" class="form-label">Nome Completo</label>
+          <input type="text" class="form-control" id="nome" placeholder="Seu nome completo" required>
+          <div class="invalid-feedback">Por favor, insira seu nome completo.</div>
+        </div>
+        <div class="mb-3">
+          <label for="cartao" class="form-label">Número do Cartão</label>
+          <input type="text" class="form-control" id="cartao" placeholder="0000 0000 0000 0000" maxlength="19" required pattern="\d{4} \d{4} \d{4} \d{4}">
+          <div class="invalid-feedback">Por favor, insira um número de cartão válido (formato: 0000 0000 0000 0000).</div>
+        </div>
+        <div class="mb-3">
+          <label for="cpf" class="form-label">CPF</label>
+          <input type="text" class="form-control" id="cpf" placeholder="000.000.000-00" maxlength="14" required pattern="\d{3}\.\d{3}\.\d{3}-\d{2}">
+          <div class="invalid-feedback">Por favor, insira um CPF válido (formato: 000.000.000-00).</div>
+        </div>
+        <button type="submit" class="btn btn-primary w-100">Entrar</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="login.js"></script>
+</body>
+</html>
